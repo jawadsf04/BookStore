@@ -2,6 +2,10 @@
 
 The storefront of an online book shop, with a home page and a shop page. It uses sample data from `frontend/src/assets/data.jsx`; there is no backend, cart or checkout yet.
 
+![Book store home page](docs/screenshots/home.png)
+
+![Shop page with search and categories](docs/screenshots/shop.png)
+
 ## Tech stack
 
 React 19, Vite (Rolldown), Tailwind CSS 4, React Router
